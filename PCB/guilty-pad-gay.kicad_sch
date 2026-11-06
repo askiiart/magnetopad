@@ -4957,6 +4957,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 60.96) (xy 76.2 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7429ab89-74ee-470a-8dd2-dd34796e050d")
+	)
+	(wire
+		(pts
 			(xy 101.6 147.32) (xy 101.6 158.75)
 		)
 		(stroke
@@ -5014,6 +5024,16 @@
 			(type default)
 		)
 		(uuid "7e1f75e7-0e39-4d4f-8434-86dfce9cb40d")
+	)
+	(wire
+		(pts
+			(xy 71.12 57.15) (xy 76.2 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "849f644e-62a8-44f9-af0a-2f5eb0174ff0")
 	)
 	(wire
 		(pts
@@ -5087,16 +5107,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 87.63) (xy 106.68 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0a9f5dd-9292-4492-9a16-fb6c5e3e0b9b")
-	)
-	(wire
-		(pts
 			(xy 71.12 149.86) (xy 71.12 148.59)
 		)
 		(stroke
@@ -5147,16 +5157,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 82.55) (xy 100.33 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b82bb989-b8f0-414c-8485-2fb4d5df7762")
-	)
-	(wire
-		(pts
 			(xy 67.31 64.77) (xy 76.2 64.77)
 		)
 		(stroke
@@ -5164,16 +5164,6 @@
 			(type default)
 		)
 		(uuid "b8d0b877-93da-4e39-b519-7474f553095b")
-	)
-	(wire
-		(pts
-			(xy 106.68 82.55) (xy 105.41 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b956ccdd-0262-431b-a2ec-fc21a9f8795d")
 	)
 	(wire
 		(pts
@@ -5244,16 +5234,6 @@
 			(type default)
 		)
 		(uuid "d269d9f5-feb5-4dc3-aea8-87bb95709bf2")
-	)
-	(wire
-		(pts
-			(xy 101.6 87.63) (xy 101.6 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3370796-5337-4e19-886f-1898f22c6902")
 	)
 	(wire
 		(pts
@@ -5375,16 +5355,6 @@
 		)
 		(uuid "0452ec12-ddf1-46a2-953d-62265ccda8cd")
 	)
-	(label "COL1"
-		(at 106.68 87.63 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0e50ae9f-e1c4-4164-bb34-2224a612cc68")
-	)
 	(label "I2C_SDA"
 		(at 119.38 107.95 180)
 		(effects
@@ -5455,6 +5425,26 @@
 		)
 		(uuid "4da25aba-0c5b-41c3-842a-42def83a10be")
 	)
+	(label "COL0"
+		(at 71.12 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "50abbccc-9514-4c40-a217-9b9389bb78e8")
+	)
+	(label "COL1"
+		(at 71.12 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ed93ca5-37f6-4660-9bd0-9d9aa6ed8135")
+	)
 	(label "ROW0"
 		(at 124.46 60.96 180)
 		(effects
@@ -5504,16 +5494,6 @@
 			(justify left bottom)
 		)
 		(uuid "88376aaf-333a-45d4-855f-cf968e65dcc8")
-	)
-	(label "COL0"
-		(at 101.6 87.63 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "925ed5b7-e89f-44e4-8e4a-da14004f67de")
 	)
 	(label "LED_CONTROL"
 		(at 162.56 74.93 180)
